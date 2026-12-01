@@ -1,13 +1,13 @@
 {
   "title": "High Yield Credit Spread",
-  "latest": 3.77,
-  "latest_hy": 3.77,
-  "latest_baa": 1.61,
-  "updated_at": "2026-11-30T03:39:04Z",
+  "latest": 3.68,
+  "latest_hy": 3.68,
+  "latest_baa": 1.56,
+  "updated_at": "2026-12-01T11:07:01Z",
   "source": "FRED BAA10Y, BAMLH0A0HYM2",
   "chart_path": "/charts/credit_spread.png",
   "description": "Moody's Baa minus 10-year Treasury, plus ICE BofA high-yield OAS where FRED still publishes it.",
-  "summary": "This is the extra yield lenders demand to hold company debt instead of Treasuries. When it jumps, credit is getting tight. Orange is ICE BofA US High Yield OAS, the junk-bond spread. FRED only publishes about three years of it as of 2026 (from 2023-11-28). Silver is Moody's Baa minus the 10-year Treasury \u2014 the long public credit-spread series.",
+  "summary": "This is the extra yield lenders demand to hold company debt instead of Treasuries. When it jumps, credit is getting tight. Orange is ICE BofA US High Yield OAS, the junk-bond spread. FRED only publishes about three years of it as of 2026 (from 2023-12-01). Silver is Moody's Baa minus the 10-year Treasury \u2014 the long public credit-spread series.",
   "papers": [
     {
       "title": "FRED: Moody's Baa minus 10-Year Treasury (BAA10Y)",
@@ -26,7 +26,7 @@
       "url": "https://www.federalreserve.gov/releases/h15/"
     }
   ],
-  "hy_start": "2023-11-28",
+  "hy_start": "2023-12-01",
   "observations": [
     {
       "date": "1986-01-02",
@@ -56899,20 +56899,20 @@
     {
       "date": "2023-11-28",
       "baa": 1.75,
-      "hy": 3.9,
-      "value": 3.9
+      "hy": null,
+      "value": 1.75
     },
     {
       "date": "2023-11-29",
       "baa": 1.72,
-      "hy": 3.8,
-      "value": 3.8
+      "hy": null,
+      "value": 1.72
     },
     {
       "date": "2023-11-30",
       "baa": 1.67,
-      "hy": 3.84,
-      "value": 3.84
+      "hy": null,
+      "value": 1.67
     },
     {
       "date": "2023-12-01",
@@ -61602,7 +61602,7 @@
     },
     {
       "date": "2026-11-25",
-      "baa": null,
+      "baa": 1.63,
       "hy": 3.77,
       "value": 3.77
     },
@@ -61611,6 +61611,12 @@
       "baa": null,
       "hy": 3.77,
       "value": 3.77
+    },
+    {
+      "date": "2026-11-27",
+      "baa": 1.56,
+      "hy": 3.68,
+      "value": 3.68
     }
   ],
   "recessions": [
