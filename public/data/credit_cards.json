@@ -4,7 +4,7 @@
   "latest_adjusted": 224.85,
   "base_m2": 4791.6,
   "base_date": "2000-06-28",
-  "updated_at": "2026-12-03T21:43:23Z",
+  "updated_at": "2026-12-04T11:11:35Z",
   "source": "FRED CCLACBW027SBOG, M2SL",
   "chart_path": "/charts/credit_cards.png",
   "description": "Bank credit-card balances, plus the same balances held against M2 growth.",
