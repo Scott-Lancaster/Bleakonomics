@@ -1,7 +1,7 @@
 {
   "title": "US Unemployment Rate",
-  "latest": 4.1,
-  "updated_at": "2026-12-04T11:11:16Z",
+  "latest": 4.0,
+  "updated_at": "2026-12-05T03:45:40Z",
   "source": "FRED",
   "chart_path": "/charts/unemployment.png",
   "description": "Monthly U.S. unemployment rate with Sahm Rule context.",
@@ -16,7 +16,7 @@
       "url": "https://fred.stlouisfed.org/series/SAHMREALTIME"
     }
   ],
-  "sahm": -8.881784197001252e-16,
+  "sahm": -0.033333333333333215,
   "status": "Safe",
   "observations": [
     {
@@ -3528,6 +3528,12 @@
       "value": 4.1,
       "sahm": -8.881784197001252e-16,
       "three_month_average": 4.133333333333332
+    },
+    {
+      "date": "2026-11-01",
+      "value": 4.0,
+      "sahm": -0.033333333333333215,
+      "three_month_average": 4.099999999999999
     }
   ],
   "recessions": [

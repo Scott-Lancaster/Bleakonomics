@@ -1,10 +1,10 @@
 {
   "title": "Credit Card Debt",
-  "latest": 1104.28,
-  "latest_adjusted": 224.85,
+  "latest": 1104.55,
+  "latest_adjusted": 224.9,
   "base_m2": 4791.6,
   "base_date": "2000-06-28",
-  "updated_at": "2026-12-04T11:11:35Z",
+  "updated_at": "2026-12-05T03:45:59Z",
   "source": "FRED CCLACBW027SBOG, M2SL",
   "chart_path": "/charts/credit_cards.png",
   "description": "Bank credit-card balances, plus the same balances held against M2 growth.",
@@ -9641,37 +9641,44 @@
     },
     {
       "date": "2026-10-21",
-      "value": 1100.581,
-      "nominal": 1100.581,
+      "value": 1100.58,
+      "nominal": 1100.58,
       "adjusted": 224.095,
       "m2": 23532.8
     },
     {
       "date": "2026-10-28",
-      "value": 1099.155,
-      "nominal": 1099.155,
-      "adjusted": 223.805,
+      "value": 1099.153,
+      "nominal": 1099.153,
+      "adjusted": 223.804,
       "m2": 23532.8
     },
     {
       "date": "2026-11-04",
-      "value": 1101.183,
-      "nominal": 1101.183,
-      "adjusted": 224.218,
+      "value": 1101.181,
+      "nominal": 1101.181,
+      "adjusted": 224.217,
       "m2": 23532.8
     },
     {
       "date": "2026-11-11",
-      "value": 1100.313,
-      "nominal": 1100.313,
-      "adjusted": 224.041,
+      "value": 1100.31,
+      "nominal": 1100.31,
+      "adjusted": 224.04,
       "m2": 23532.8
     },
     {
       "date": "2026-11-18",
-      "value": 1104.28,
-      "nominal": 1104.28,
+      "value": 1104.277,
+      "nominal": 1104.277,
       "adjusted": 224.848,
+      "m2": 23532.8
+    },
+    {
+      "date": "2026-11-25",
+      "value": 1104.55,
+      "nominal": 1104.55,
+      "adjusted": 224.903,
       "m2": 23532.8
     }
   ],
