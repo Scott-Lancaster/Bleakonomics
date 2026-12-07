@@ -4,7 +4,7 @@
   "latest_gold_oz": 1.9288,
   "latest_ma200": 7367.26,
   "latest_gold": 3783.3,
-  "updated_at": "2026-12-06T03:24:14Z",
+  "updated_at": "2026-12-07T03:44:57Z",
   "source": "Yahoo ^GSPC, FRED SP500, datasets/gold-prices monthly, Yahoo GC=F",
   "chart_path": "/charts/sp500.png",
   "description": "S&P 500 in dollars and the same index priced in ounces of gold.",
