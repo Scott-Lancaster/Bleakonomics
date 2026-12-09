@@ -1,13 +1,13 @@
 {
   "title": "High Yield Credit Spread",
-  "latest": 3.55,
-  "latest_hy": 3.55,
+  "latest": 3.63,
+  "latest_hy": 3.63,
   "latest_baa": 1.56,
-  "updated_at": "2026-12-08T07:50:21Z",
+  "updated_at": "2026-12-09T07:01:18Z",
   "source": "FRED BAA10Y, BAMLH0A0HYM2",
   "chart_path": "/charts/credit_spread.png",
   "description": "Moody's Baa minus 10-year Treasury, plus ICE BofA high-yield OAS where FRED still publishes it.",
-  "summary": "This is the extra yield lenders demand to hold company debt instead of Treasuries. When it jumps, credit is getting tight. Orange is ICE BofA US High Yield OAS, the junk-bond spread. FRED only publishes about three years of it as of 2026 (from 2023-12-08). Silver is Moody's Baa minus the 10-year Treasury \u2014 the long public credit-spread series.",
+  "summary": "This is the extra yield lenders demand to hold company debt instead of Treasuries. When it jumps, credit is getting tight. Orange is ICE BofA US High Yield OAS, the junk-bond spread. FRED only publishes about three years of it as of 2026 (from 2023-12-11). Silver is Moody's Baa minus the 10-year Treasury \u2014 the long public credit-spread series.",
   "papers": [
     {
       "title": "FRED: Moody's Baa minus 10-Year Treasury (BAA10Y)",
@@ -26,7 +26,7 @@
       "url": "https://www.federalreserve.gov/releases/h15/"
     }
   ],
-  "hy_start": "2023-12-08",
+  "hy_start": "2023-12-11",
   "observations": [
     {
       "date": "1986-01-02",
@@ -56947,8 +56947,8 @@
     {
       "date": "2023-12-08",
       "baa": 1.61,
-      "hy": 3.75,
-      "value": 3.75
+      "hy": null,
+      "value": 1.61
     },
     {
       "date": "2023-12-11",
@@ -61647,6 +61647,12 @@
       "baa": 1.56,
       "hy": 3.55,
       "value": 3.55
+    },
+    {
+      "date": "2026-12-07",
+      "baa": 1.56,
+      "hy": 3.63,
+      "value": 3.63
     }
   ],
   "recessions": [
