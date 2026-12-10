@@ -1,7 +1,7 @@
 {
   "title": "CPI Inflation",
   "latest": 4.080556369412025,
-  "updated_at": "2026-12-09T07:00:29Z",
+  "updated_at": "2026-12-10T10:40:57Z",
   "source": "FRED",
   "chart_path": "/charts/cpi.png",
   "description": "Monthly year-over-year inflation derived from CPIAUCSL.",
