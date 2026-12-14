@@ -3,7 +3,7 @@
   "latest": 3.76,
   "latest_hy": 3.76,
   "latest_baa": 1.56,
-  "updated_at": "2026-12-13T09:48:29Z",
+  "updated_at": "2026-12-14T10:12:24Z",
   "source": "FRED BAA10Y, BAMLH0A0HYM2",
   "chart_path": "/charts/credit_spread.png",
   "description": "Moody's Baa minus 10-year Treasury, plus ICE BofA high-yield OAS where FRED still publishes it.",
