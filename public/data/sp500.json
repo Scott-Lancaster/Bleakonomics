@@ -1,10 +1,10 @@
 {
   "title": "S&P 500",
-  "latest": 7196.6,
-  "latest_gold_oz": 1.9322,
-  "latest_ma200": 7377.06,
-  "latest_gold": 3724.5,
-  "updated_at": "2026-12-18T01:41:52Z",
+  "latest": 7301.33,
+  "latest_gold_oz": 1.9867,
+  "latest_ma200": 7379.41,
+  "latest_gold": 3675.1,
+  "updated_at": "2026-12-19T01:32:20Z",
   "source": "Yahoo ^GSPC, FRED SP500, datasets/gold-prices monthly, Yahoo GC=F",
   "chart_path": "/charts/sp500.png",
   "description": "S&P 500 in dollars and the same index priced in ounces of gold.",
@@ -98762,34 +98762,17 @@
       "value": 7196.6,
       "spx": 7196.6,
       "ma200": 7377.06,
-      "gold": 3724.5,
-      "gold_oz": 1.9322
+      "gold": 3734.6,
+      "gold_oz": 1.927
+    },
+    {
+      "date": "2026-12-18",
+      "value": 7301.33,
+      "spx": 7301.33,
+      "ma200": 7379.41,
+      "gold": 3675.1,
+      "gold_oz": 1.9867
     }
   ],
-  "recessions": [
-    {
-      "start": "1980-02-01",
-      "end": "1980-08-01"
-    },
-    {
-      "start": "1981-08-01",
-      "end": "1982-12-01"
-    },
-    {
-      "start": "1990-08-01",
-      "end": "1991-04-01"
-    },
-    {
-      "start": "2001-04-01",
-      "end": "2001-12-01"
-    },
-    {
-      "start": "2008-01-01",
-      "end": "2009-07-01"
-    },
-    {
-      "start": "2020-03-01",
-      "end": "2020-05-01"
-    }
-  ]
+  "recessions": []
 }
