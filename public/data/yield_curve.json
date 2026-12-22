@@ -1,7 +1,7 @@
 {
   "title": "10Y - 2Y Treasury Yield Spread",
-  "latest": 0.18,
-  "updated_at": "2026-12-18T01:40:22Z",
+  "latest": 0.16,
+  "updated_at": "2026-12-22T03:27:40Z",
   "source": "FRED",
   "chart_path": "/charts/yield_curve.png",
   "description": "Daily spread between the 10-year and 2-year U.S. Treasury yields.",
@@ -48968,6 +48968,14 @@
     {
       "date": "2026-12-17",
       "value": 0.18
+    },
+    {
+      "date": "2026-12-18",
+      "value": 0.17
+    },
+    {
+      "date": "2026-12-21",
+      "value": 0.16
     }
   ],
   "recessions": [

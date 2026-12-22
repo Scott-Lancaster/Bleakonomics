@@ -1,7 +1,7 @@
 {
   "title": "WTI Crude Oil",
   "latest": 77.73,
-  "updated_at": "2026-12-18T01:41:49Z",
+  "updated_at": "2026-12-22T03:27:46Z",
   "source": "FRED WTISPLC (monthly to 1985), DCOILWTICO (daily from 1986)",
   "chart_path": "/charts/oil.png",
   "description": "West Texas Intermediate crude oil, dollars per barrel. Monthly before 1986, daily after.",
