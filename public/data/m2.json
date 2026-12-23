@@ -1,8 +1,8 @@
 {
   "title": "Major-region money supply (USD)",
-  "latest": 104.71,
+  "latest": 104.8,
   "latest_yoy": 4.5,
-  "updated_at": "2026-12-22T03:27:55Z",
+  "updated_at": "2026-12-23T02:47:39Z",
   "source": "FRED M2SL, ECB M2, FRED/World Bank China and Japan, FRED FX",
   "chart_path": "/charts/m2.png",
   "description": "US, euro-area, China, and Japan money supply converted to trillions of USD, plus the four-region total.",
@@ -3381,33 +3381,33 @@
     },
     {
       "date": "2026-10-01",
-      "us": 23.533,
+      "us": 23.532,
       "europe": 18.464,
       "china": 52.27,
       "japan": 10.446,
-      "total": 104.714,
+      "total": 104.713,
       "yoy": 6.63,
-      "value": 104.714
+      "value": 104.713
     },
     {
       "date": "2026-11-01",
-      "us": 23.533,
+      "us": 23.623,
       "europe": 18.464,
       "china": 52.27,
       "japan": 10.446,
-      "total": 104.714,
-      "yoy": 5.82,
-      "value": 104.714
+      "total": 104.804,
+      "yoy": 5.91,
+      "value": 104.804
     },
     {
       "date": "2026-12-01",
-      "us": 23.533,
+      "us": 23.623,
       "europe": 18.464,
       "china": 52.27,
       "japan": 10.446,
-      "total": 104.714,
-      "yoy": 4.45,
-      "value": 104.714
+      "total": 104.804,
+      "yoy": 4.54,
+      "value": 104.804
     }
   ],
   "recessions": [
