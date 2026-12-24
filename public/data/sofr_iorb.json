@@ -1,7 +1,7 @@
 {
   "title": "SOFR - IORB Spread",
   "latest": 2.0,
-  "updated_at": "2026-12-23T02:47:08Z",
+  "updated_at": "2026-12-24T02:52:58Z",
   "source": "FRED",
   "chart_path": "/charts/sofr_iorb.png",
   "description": "Daily spread between SOFR and the Interest Rate on Reserve Balances, shown in basis points.",
@@ -9442,6 +9442,13 @@
       "sofr": 4.17,
       "iorb": 4.15,
       "ma30": 2.533333333333331
+    },
+    {
+      "date": "2026-12-22",
+      "value": 1.9999999999999574,
+      "sofr": 4.17,
+      "iorb": 4.15,
+      "ma30": 2.633333333333329
     }
   ]
 }

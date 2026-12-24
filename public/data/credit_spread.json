@@ -1,9 +1,9 @@
 {
   "title": "High Yield Credit Spread",
-  "latest": 3.57,
-  "latest_hy": 3.57,
-  "latest_baa": 1.56,
-  "updated_at": "2026-12-23T02:47:57Z",
+  "latest": 3.58,
+  "latest_hy": 3.58,
+  "latest_baa": 1.58,
+  "updated_at": "2026-12-24T02:54:27Z",
   "source": "FRED BAA10Y, BAMLH0A0HYM2",
   "chart_path": "/charts/credit_spread.png",
   "description": "Moody's Baa minus 10-year Treasury, plus ICE BofA high-yield OAS where FRED still publishes it.",
@@ -61713,6 +61713,12 @@
       "baa": 1.56,
       "hy": 3.57,
       "value": 3.57
+    },
+    {
+      "date": "2026-12-22",
+      "baa": 1.58,
+      "hy": 3.58,
+      "value": 3.58
     }
   ],
   "recessions": [
