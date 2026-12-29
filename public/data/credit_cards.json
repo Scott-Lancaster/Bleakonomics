@@ -1,10 +1,10 @@
 {
   "title": "Credit Card Debt",
-  "latest": 1108.0,
-  "latest_adjusted": 224.74,
+  "latest": 1105.3,
+  "latest_adjusted": 224.19,
   "base_m2": 4791.6,
   "base_date": "2000-06-28",
-  "updated_at": "2026-12-28T02:18:57Z",
+  "updated_at": "2026-12-29T04:22:46Z",
   "source": "FRED CCLACBW027SBOG, M2SL",
   "chart_path": "/charts/credit_cards.png",
   "description": "Bank credit-card balances, plus the same balances held against M2 growth.",
@@ -9620,79 +9620,86 @@
     },
     {
       "date": "2026-09-30",
-      "value": 1101.912,
-      "nominal": 1101.912,
-      "adjusted": 224.41,
+      "value": 1101.931,
+      "nominal": 1101.931,
+      "adjusted": 224.414,
       "m2": 23528.2
     },
     {
       "date": "2026-10-07",
-      "value": 1100.216,
-      "nominal": 1100.216,
-      "adjusted": 223.859,
+      "value": 1100.225,
+      "nominal": 1100.225,
+      "adjusted": 223.861,
       "m2": 23549.8
     },
     {
       "date": "2026-10-14",
-      "value": 1100.898,
-      "nominal": 1100.898,
-      "adjusted": 223.802,
+      "value": 1100.902,
+      "nominal": 1100.902,
+      "adjusted": 223.803,
       "m2": 23570.4
     },
     {
       "date": "2026-10-21",
-      "value": 1101.655,
-      "nominal": 1101.655,
-      "adjusted": 223.76,
+      "value": 1101.689,
+      "nominal": 1101.689,
+      "adjusted": 223.767,
       "m2": 23591.0
     },
     {
       "date": "2026-10-28",
-      "value": 1100.127,
-      "nominal": 1100.127,
-      "adjusted": 223.255,
+      "value": 1100.182,
+      "nominal": 1100.182,
+      "adjusted": 223.266,
       "m2": 23611.6
     },
     {
       "date": "2026-11-04",
-      "value": 1102.138,
-      "nominal": 1102.138,
-      "adjusted": 223.552,
+      "value": 1102.211,
+      "nominal": 1102.211,
+      "adjusted": 223.566,
       "m2": 23623.4
     },
     {
       "date": "2026-11-11",
-      "value": 1101.255,
-      "nominal": 1101.255,
-      "adjusted": 223.373,
+      "value": 1101.34,
+      "nominal": 1101.34,
+      "adjusted": 223.39,
       "m2": 23623.4
     },
     {
       "date": "2026-11-18",
-      "value": 1105.203,
-      "nominal": 1105.203,
-      "adjusted": 224.173,
+      "value": 1105.291,
+      "nominal": 1105.291,
+      "adjusted": 224.191,
       "m2": 23623.4
     },
     {
       "date": "2026-11-25",
-      "value": 1105.432,
-      "nominal": 1105.432,
-      "adjusted": 224.22,
+      "value": 1105.546,
+      "nominal": 1105.546,
+      "adjusted": 224.243,
       "m2": 23623.4
     },
     {
       "date": "2026-12-02",
-      "value": 1103.519,
-      "nominal": 1103.519,
-      "adjusted": 223.832,
+      "value": 1103.585,
+      "nominal": 1103.585,
+      "adjusted": 223.845,
       "m2": 23623.4
     },
     {
       "date": "2026-12-09",
-      "value": 1107.999,
-      "nominal": 1107.999,
-      "adjusted": 224.74,
+      "value": 1108.044,
+      "nominal": 1108.044,
+      "adjusted": 224.75,
+      "m2": 23623.4
+    },
+    {
+      "date": "2026-12-16",
+      "value": 1105.302,
+      "nominal": 1105.302,
+      "adjusted": 224.193,
       "m2": 23623.4
     }
   ],

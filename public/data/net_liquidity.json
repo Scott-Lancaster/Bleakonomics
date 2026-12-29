@@ -1,7 +1,7 @@
 {
   "title": "US Net Liquidity",
-  "latest": 5.89,
-  "updated_at": "2026-12-28T02:18:44Z",
+  "latest": 5.86,
+  "updated_at": "2026-12-29T04:22:26Z",
   "source": "FRED WALCL, WTREGEN, RRPONTSYD",
   "chart_path": "/charts/net_liquidity.png",
   "description": "Weekly Fed assets minus TGA minus overnight RRP, trillions of dollars.",
@@ -5033,6 +5033,10 @@
     {
       "date": "2026-12-16",
       "value": 5.89
+    },
+    {
+      "date": "2026-12-23",
+      "value": 5.856
     }
   ],
   "recessions": [
