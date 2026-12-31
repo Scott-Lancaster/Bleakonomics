@@ -1,12 +1,12 @@
 {
   "title": "Major-region money supply (USD)",
-  "latest": 104.8,
-  "latest_yoy": 4.5,
-  "updated_at": "2026-12-30T02:56:20Z",
+  "latest": 104.36,
+  "latest_yoy": 4.1,
+  "updated_at": "2026-12-31T02:58:30Z",
   "source": "FRED M2SL, ECB M2, FRED/World Bank China and Japan, FRED FX",
   "chart_path": "/charts/m2.png",
   "description": "US, euro-area, China, and Japan money supply converted to trillions of USD, plus the four-region total.",
-  "summary": "This is US, euro-area, Chinese, and Japanese money, all converted into dollars. Each colored line is one region; the orange line is the four-region total. In 2024, these four were about 59% of World Bank global broad money ($90T of $152T). UK, India, and the rest of EM make up most of the remainder. Of this basket, China is about 49.9%, the US 22.5%, Europe 17.6%, Japan 10.0%. China after 2019 and Japan after late 2023 use World Bank annual figures (plus a PBOC May 2026 China print), so the last few years are less precise. FX moves the dollar lines even when local money is unchanged.",
+  "summary": "This is US, euro-area, Chinese, and Japanese money, all converted into dollars. Each colored line is one region; the orange line is the four-region total. In 2024, these four were about 59% of World Bank global broad money ($90T of $152T). UK, India, and the rest of EM make up most of the remainder. Of this basket, China is about 50.1%, the US 22.6%, Europe 17.3%, Japan 10.0%. China after 2019 and Japan after late 2023 use World Bank annual figures (plus a PBOC May 2026 China print), so the last few years are less precise. FX moves the dollar lines even when local money is unchanged.",
   "papers": [
     {
       "title": "Fed H.6 Money Stock Measures (US M2)",
@@ -38,9 +38,9 @@
     }
   ],
   "shares": {
-    "us": 22.5,
-    "europe": 17.6,
-    "china": 49.9,
+    "us": 22.6,
+    "europe": 17.3,
+    "china": 50.1,
     "japan": 10.0
   },
   "global_share_pct": 59.4,
@@ -3332,7 +3332,7 @@
     {
       "date": "2026-05-01",
       "us": 22.981,
-      "europe": 19.1,
+      "europe": 19.099,
       "china": 52.27,
       "japan": 10.446,
       "total": 104.797,
@@ -3382,32 +3382,32 @@
     {
       "date": "2026-10-01",
       "us": 23.532,
-      "europe": 18.464,
+      "europe": 18.467,
       "china": 52.27,
       "japan": 10.446,
-      "total": 104.713,
+      "total": 104.715,
       "yoy": 6.63,
-      "value": 104.713
+      "value": 104.715
     },
     {
       "date": "2026-11-01",
       "us": 23.623,
-      "europe": 18.464,
+      "europe": 18.016,
       "china": 52.27,
       "japan": 10.446,
-      "total": 104.804,
-      "yoy": 5.91,
-      "value": 104.804
+      "total": 104.356,
+      "yoy": 5.45,
+      "value": 104.356
     },
     {
       "date": "2026-12-01",
       "us": 23.623,
-      "europe": 18.464,
+      "europe": 18.016,
       "china": 52.27,
       "japan": 10.446,
-      "total": 104.804,
-      "yoy": 4.54,
-      "value": 104.804
+      "total": 104.356,
+      "yoy": 4.09,
+      "value": 104.356
     }
   ],
   "recessions": [
