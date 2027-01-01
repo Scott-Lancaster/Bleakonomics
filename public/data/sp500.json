@@ -1,10 +1,10 @@
 {
   "title": "S&P 500",
-  "latest": 7331.44,
-  "latest_gold_oz": 2.07,
-  "latest_ma200": 7402.03,
-  "latest_gold": 3541.7,
-  "updated_at": "2026-12-31T02:58:06Z",
+  "latest": 7265.61,
+  "latest_gold_oz": 2.0245,
+  "latest_ma200": 7404.78,
+  "latest_gold": 3588.9,
+  "updated_at": "2027-01-01T03:03:28Z",
   "source": "Yahoo ^GSPC, FRED SP500, datasets/gold-prices monthly, Yahoo GC=F",
   "chart_path": "/charts/sp500.png",
   "description": "S&P 500 in dollars and the same index priced in ounces of gold.",
@@ -98826,8 +98826,16 @@
       "value": 7331.44,
       "spx": 7331.44,
       "ma200": 7402.03,
-      "gold": 3541.7,
-      "gold_oz": 2.07
+      "gold": 3533.6,
+      "gold_oz": 2.0748
+    },
+    {
+      "date": "2026-12-31",
+      "value": 7265.61,
+      "spx": 7265.61,
+      "ma200": 7404.78,
+      "gold": 3588.9,
+      "gold_oz": 2.0245
     }
   ],
   "recessions": [
