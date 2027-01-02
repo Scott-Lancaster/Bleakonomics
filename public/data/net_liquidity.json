@@ -1,7 +1,7 @@
 {
   "title": "US Net Liquidity",
   "latest": 5.85,
-  "updated_at": "2027-01-01T03:03:55Z",
+  "updated_at": "2027-01-02T02:52:21Z",
   "source": "FRED WALCL, WTREGEN, RRPONTSYD",
   "chart_path": "/charts/net_liquidity.png",
   "description": "Weekly Fed assets minus TGA minus overnight RRP, trillions of dollars.",
